@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{BAEF3842-38C8-8B9E-A6D1-C02ECDF68E05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{2AF25880-3797-B296-9690-6F5C78DBE012}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Febucci.TextAnimator.Runtime", "Febucci.TextAnimator.Runtime.csproj", "{2BDDED57-723A-9F84-4A92-DA8FE0314A3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{9B7DE100-0637-3666-DADE-F285402F7D89}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Febucci.TextAnimator.Editor", "Febucci.TextAnimator.Editor.csproj", "{C2F409DF-A102-1BAE-2463-0E2CB13C1EAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Febucci.TextAnimator.Demo.Runtime", "Febucci.TextAnimator.Demo.Runtime.csproj", "{5818036C-37DA-A451-F625-650AFDA7F134}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Febucci.TextAnimator.Demo.Editor", "Febucci.TextAnimator.Demo.Editor.csproj", "{C4CE109E-CB55-578B-AA91-CE9DF515F1D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BAEF3842-38C8-8B9E-A6D1-C02ECDF68E05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAEF3842-38C8-8B9E-A6D1-C02ECDF68E05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAEF3842-38C8-8B9E-A6D1-C02ECDF68E05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAEF3842-38C8-8B9E-A6D1-C02ECDF68E05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2AF25880-3797-B296-9690-6F5C78DBE012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AF25880-3797-B296-9690-6F5C78DBE012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AF25880-3797-B296-9690-6F5C78DBE012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AF25880-3797-B296-9690-6F5C78DBE012}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2BDDED57-723A-9F84-4A92-DA8FE0314A3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BDDED57-723A-9F84-4A92-DA8FE0314A3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BDDED57-723A-9F84-4A92-DA8FE0314A3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BDDED57-723A-9F84-4A92-DA8FE0314A3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B7DE100-0637-3666-DADE-F285402F7D89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B7DE100-0637-3666-DADE-F285402F7D89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B7DE100-0637-3666-DADE-F285402F7D89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B7DE100-0637-3666-DADE-F285402F7D89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2F409DF-A102-1BAE-2463-0E2CB13C1EAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2F409DF-A102-1BAE-2463-0E2CB13C1EAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2F409DF-A102-1BAE-2463-0E2CB13C1EAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2F409DF-A102-1BAE-2463-0E2CB13C1EAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5818036C-37DA-A451-F625-650AFDA7F134}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5818036C-37DA-A451-F625-650AFDA7F134}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5818036C-37DA-A451-F625-650AFDA7F134}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5818036C-37DA-A451-F625-650AFDA7F134}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4CE109E-CB55-578B-AA91-CE9DF515F1D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4CE109E-CB55-578B-AA91-CE9DF515F1D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4CE109E-CB55-578B-AA91-CE9DF515F1D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4CE109E-CB55-578B-AA91-CE9DF515F1D9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
